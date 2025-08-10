@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aug-pharma - Application Santé</title>
+  <meta name="description" content="Aug-pharma, l’application Android pour étudiants et professionnels de santé avec Dorosz, pharmacies de garde, Pharma-gazine et Quiz-Game." />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #90EE90, #98FB98);
+      color: #2E7D32;
+      text-align: center;
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    img.logo {
+      max-width: 180px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    img.creator {
+      max-width: 150px;
+      border-radius: 50%;
+      margin: 30px auto 15px;
+      display: block;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 5px;
+    }
+    h2 {
+      margin-top: 40px;
+      font-size: 1.5em;
+      color: #145214;
+    }
+    p.description {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      white-space: pre-line;
+    }
+    a.download-btn {
+      display: inline-block;
+      background-color: #2E7D32;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-size: 1.3em;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      margin-top: 20px;
+    }
+    a.download-btn:hover {
+      background-color: #1B5E20;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <img class="logo" src="https://www.dropbox.com/scl/fi/fh6mj00rowmqz2iemowem/image_1753010112514.jpeg?rlkey=ftl795x3qs2j719h0pifmgfob&st=6gamvgwj&dl=1" alt="Logo Aug-pharma" />
+
+  <h1>Aug-pharma</h1>
+  
+  <p class="description">
+📢 🚨 A tous les étudiants et professionnels de santé
+
+Découvrez AUG-PHARMA ✅ (Application Android)
+
+Elle vous offre 4 sections utiles et accessibles :
+
+📗 Dorosz : le célèbre guide de médicaments en PDF (accès en ligne)
+
+💊 Pharmacies de garde : localisez facilement les pharmacies ouvertes partout à Madagascar (mise à jour en ligne, consultation hors ligne)
+
+📰 Pharma-gazine : un magazine captivant sur la santé mondiale (consultation hors ligne)
+
+🎮 Quiz-Game : un jeu de quiz interactif pour tester vos connaissances sur les médicaments (disponible hors ligne)
+  </p>
+
+  <a class="download-btn" href="https://www.mediafire.com/file/6lhzzjm2o0dwxtq/Aug-pharma.apk/file?dkey=6lhzzjm2o0dwxt" target="_blank" rel="noopener noreferrer">
+    📥 Télécharger l'application
+  </a>
+
+  <h2>Fondateur et développeur</h2>
+  <img class="creator" src="https://www.dropbox.com/scl/fi/iky7nqyz6zjfrjzdvadxp/retouch_2025071716455733-picsay.png?rlkey=5jgqt9k9x6vaphxy6u8dy0iau&st=d5vx6z1t&dl=1" alt="Photo de FITAHIANTSOANOMENJANAHARY Jean Augustin" />
+  <p><strong>FITAHIANTSOANOMENJANAHARY Jean Augustin</strong></p>
+
+  <footer>
+    &copy; 2025 Aug-pharma. Tous droits réservés.
+  </footer>
+
+</body>
+</html>
